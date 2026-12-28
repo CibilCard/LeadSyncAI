@@ -1,0 +1,1 @@
+-keep class com.leadsync.ai.engine.GeminiAnalysisResult { *; }
